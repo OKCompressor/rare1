@@ -1,0 +1,5 @@
+dataset,lane,mode,threshold,tokens,base_gzip_bundle_bytes,rare_gzip_bundle_bytes,delta_gzip_bytes,base_xz_bundle_bytes,rare_xz_bundle_bytes,delta_xz_bytes,apply_ms,decode_ms,roundtrip
+enwik7,redumb_chunk000,ids,1,4169298,3765639,3790702,25063,2942884,2877748,-65136,1865,1189,OK
+enwik7,redumb_chunk000,words,1,4169298,3765639,3917397,151758,2942884,2854788,-88096,1820,1260,OK
+enwik8,redumb_chunk000,ids,1,40770722,35568655,35603893,35238,26039876,25667092,-372784,17129,11304,OK
+enwik8,redumb_chunk000,words,1,40770722,35568655,36292312,723657,26039876,25525700,-514176,16659,12105,OK
